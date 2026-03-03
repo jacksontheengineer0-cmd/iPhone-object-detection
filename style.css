@@ -1,0 +1,28 @@
+body { margin: 0; background: #000; color: white; font-family: -apple-system, BlinkMacSystemFont, sans-serif; }
+#container { position: relative; width: 100vw; height: 100vh; overflow: hidden; }
+video, canvas { position: absolute; width: 100%; height: 100%; object-fit: cover; }
+#ui-overlay {
+    position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%);
+    width: 80%; background: rgba(0,0,0,0.7); padding: 20px; border-radius: 20px;
+    text-align: center; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);
+}
+#stats { font-size: 0.9rem; color: #00ffcc; }
+/* Add this to style.css */
+#export-btn {
+    background: #00ffcc;
+    color: #000;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    cursor: pointer;
+    width: 100%;
+    -webkit-tap-highlight-color: transparent;
+}
+
+#export-btn:active {
+    background: #00cca3;
+    transform: scale(0.98);
+}
